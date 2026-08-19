@@ -11,7 +11,7 @@ namespace repaso_funciones_ahora_metodos_
 
         private static void Main(string[] args)
         {
-            
+            Sumar3(56, 89);
            
         }
 
