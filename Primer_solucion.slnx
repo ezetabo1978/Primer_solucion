@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="Libreria_metodos_input/Libreria_metodos.csproj" Id="586c08d3-d4de-4116-af79-d6205c33bedf" />
   <Project Path="proyecto_de_consola/proyecto_de_consola.csproj" />
   <Project Path="repaso_funciones(ahora_metodos)/repaso_funciones(ahora_metodos).csproj" Id="cc13dd1a-93cb-4210-a77e-81423fc11bae" />
+  <Project Path="Test_Calculadora/Test_Calculadora.csproj" Id="dc5823b7-4cb5-4a93-9bfd-21247006bfad" />
 </Solution>
